@@ -1,0 +1,7 @@
+.Renviron
+.Rhistory
+.RData
+output/
+figure/
+*.tif
+*.jp2
