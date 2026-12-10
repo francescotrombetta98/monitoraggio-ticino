@@ -13,7 +13,7 @@
 # Output: output/stat_LCP.csv, output/stat_CF25.csv
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 
 mk    <- rast(file.path(OUT_DIR, "MK_pixelwise.tif"))
 parco <- project(leggi_parco(), crs(mk))

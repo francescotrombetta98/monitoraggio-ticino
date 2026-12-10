@@ -11,7 +11,7 @@
 #         (NDVI x 10000, INT2S)
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 
 aoi <- st_transform(st_read(SHP_AOI, quiet = TRUE), 32632)
 

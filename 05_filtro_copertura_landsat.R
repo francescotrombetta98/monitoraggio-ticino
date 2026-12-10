@@ -8,7 +8,7 @@
 #         output/landsat_per_scena.csv  (data, anno, mese, ndvi, evi)
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 
 parco <- leggi_parco()
 

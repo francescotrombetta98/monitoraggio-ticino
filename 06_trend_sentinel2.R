@@ -8,7 +8,7 @@
 # Output: output/s2_per_scena.csv, output/s2_trend.csv
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(trend)
 
 parco <- leggi_parco()

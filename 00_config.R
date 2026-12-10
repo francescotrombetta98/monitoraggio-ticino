@@ -4,7 +4,7 @@
 # Monitoraggio satellitare della vegetazione nel Parco Naturale
 # del Ticino Piemontese (Sentinel-2 2016-2025, Landsat 1984-2025)
 # ============================================================
-# Uso: ogni script inizia con source("R/00_config.R").
+# Uso: ogni script inizia con source("00_config.R").
 # Modificare solo BASE_DIR e i percorsi degli shapefile.
 #
 # Credenziali: NON vanno scritte negli script. Inserirle nel file

@@ -11,7 +11,7 @@
 #   Carta 2 Sen slope e tau di Kendall pixel-wise
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(ggplot2)
 library(patchwork)
 library(tidyterra)

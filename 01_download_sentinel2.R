@@ -7,7 +7,7 @@
 # Output: Sentinel_2/T32TMR/Level2/<anno>/<prodotto>/*.jp2
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(httr)
 library(jsonlite)
 library(xml2)

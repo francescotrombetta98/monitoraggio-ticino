@@ -11,7 +11,7 @@
 # Output: output/landsat_metriche_annuali.csv, output/landsat_trend.csv
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(trend)
 library(modifiedmk)
 

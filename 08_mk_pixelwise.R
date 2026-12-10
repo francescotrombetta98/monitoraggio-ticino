@@ -8,7 +8,7 @@
 # Output: output/MK_pixelwise.tif (bande: tau, pvalue, sen_slope)
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(trend)
 
 parco <- leggi_parco()

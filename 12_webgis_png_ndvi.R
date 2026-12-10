@@ -7,7 +7,7 @@
 # Output: ndvi_AAAAMMGG.png
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(png)
 
 DIR_IN  <- file.path(BASE_DIR, "webgis", "ndvi_2025_3857")

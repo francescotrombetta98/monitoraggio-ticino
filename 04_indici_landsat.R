@@ -10,7 +10,7 @@
 #         Landsat/output_EVI/<anno>/EVI_<data>_<sensore>.tif
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 
 aoi <- vect(st_read(SHP_AOI, quiet = TRUE))
 

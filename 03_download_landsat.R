@@ -9,7 +9,7 @@
 # Output: Landsat/Level2/<anno>/<AAAAMMGG>_<LANDSAT_n>/*.TIF
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(rstac)
 library(httr)
 library(jsonlite)

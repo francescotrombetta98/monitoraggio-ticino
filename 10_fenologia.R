@@ -16,7 +16,7 @@
 #         output/fenologia_diradamento.csv
 # ============================================================
 
-source("R/00_config.R")
+source("00_config.R")
 library(phenofit)
 library(trend)
 
